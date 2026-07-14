@@ -1,0 +1,9 @@
+/build/
+/.Xil/
+/*.jou
+/*.log
+/*.backup.jou
+/*.backup.log
+/*.str
+/*.mcs
+/*.prm
